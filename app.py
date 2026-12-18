@@ -128,7 +128,7 @@ def inject_dark_theme_css():
 # 1. DASHBOARD VIEW
 # ---------------------------------------------------------------------------
 
-def render_dashboard_view(df: pd.DataFrame, metrics: Dict[str, Any], settings: Dict[str, str], goal: Dict[str, Any]) -&gt; None:
+def render_dashboard_view(df: pd.DataFrame, metrics: Dict[str, Any], settings: Dict[str, str], goal: Dict[str, Any]):
     sym = settings.get("currency_symbol", "₹")
     target_amt = float(goal.get("target_amount", 250000.0))
     # Dynamic progress blends base goal progress with net realized P&amp;L
