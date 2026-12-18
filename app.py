@@ -155,7 +155,7 @@ def render_dashboard_view(df: pd.DataFrame, metrics: Dict[str, Any], settings: D
         st.plotly_chart(build_goal_ring_chart(goal_pct), use_container_width=True, config={"displayModeBar": False})
 
     with top_c2:
-        pnl_color = "#00E676" if metrics["net_pnl"] &gt;= 0 else "#FF5252"
+        pnl_color = "#00E676" if metrics["net_pnl"] > 0 else "#FF5252"
         ret_sign = "+" if metrics["return_pct"] &gt;= 0 else ""
         st.markdown(
             f"""
