@@ -134,7 +134,7 @@ def render_dashboard_view(df: pd.DataFrame, metrics: Dict[str, Any], settings: D
     # Dynamic progress blends base goal progress with net realized P&amp;L
     base_cur = float(goal.get("current_amount", 0.0))
     live_progress_amt = max(0.0, base_cur + max(0.0, metrics["net_pnl"]))
-    goal_pct = min(100.0, (live_progress_amt / target_amt * 100.0) if target_amt &gt; 0 else 0.0)
+    goal_pct = min(100.0, (live_progress_amt / target_amt * 100.0) if target_amt > 0 else 0.0)
 
     top_c1, top_c2 = st.columns([1.05, 1.15])
     with top_c1:
