@@ -258,7 +258,7 @@ def render_dashboard_view(df: pd.DataFrame, metrics: Dict[str, Any], settings: D
 # 2. ANALYSIS VIEW
 # ---------------------------------------------------------------------------
 
-def render_analysis_view(df: pd.DataFrame, settings: Dict[str, str]) -&gt; None:
+def render_analysis_view(df: pd.DataFrame, settings: Dict[str, str]) -> None:
     sym = settings.get("currency_symbol", "₹")
     starting_bal = float(settings.get("starting_balance", 250000.0))
 
