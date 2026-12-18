@@ -338,7 +338,7 @@ def render_analysis_view(df: pd.DataFrame, settings: Dict[str, str]) -> None:
             filtered.groupby("setup_tag", as_index=False)
             .agg(
                 Trades=("id", "count"),
-                Win_Rate=("pnl", lambda s: round((s &gt; 0).mean() * 100, 1)),
+                Win_Rate=("pnl", lambda s: round((s > 0).mean() * 100, 1)),
                 Avg_R=("r_multiple", lambda s: round(s.mean(), 2)),
                 Net_PnL=("pnl", "sum"),
             )
