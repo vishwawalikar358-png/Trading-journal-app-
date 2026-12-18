@@ -56,7 +56,7 @@ if "db_bootstrapped" not in st.session_state:
     st.session_state["db_bootstrapped"] = True
 
 
-def inject_dark_theme_css() -&gt; None:
+def inject_dark_theme_css(): -&gt; :
     st.markdown(
         """
         &lt;style&gt;
