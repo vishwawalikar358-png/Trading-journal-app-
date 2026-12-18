@@ -28,7 +28,7 @@ st.markdown(
 SETUPS = ["Breakout", "Pullback", "VWAP Rejection", "Gap Fill", "Reversal", "Other"]
 
 
-def get_default_trades() -&gt; pd.DataFrame:
+def get_default_trades() :
     data = [
         {
             "id": 1,
